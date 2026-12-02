@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "template": "acuity-dcf-repair-v3-three-axes",
+  "case_id": "gpt-6.1-sol-acuity-r1",
+  "source_run": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1",
+  "source_workbook_sha256": "391d47248f0796888b05baab20e701fd270f71edb54c8c2c9711f13554d66bcf",
+  "source_builder_sha256": "0f3521efa9d0fcbee98e71acad682a9907545d75f67646402bf7a043f4e66270",
+  "rewardkit_source": "/home/jhy/Research/co-evolution/harbor/packages/rewardkit",
+  "rewardkit_package_sha256": "6c81e6593d7ad06a14f010fc72eb3bba0264855eae4722071ef3499336dc6d1a",
+  "trajectory_rubric_sha256": "4349d908e37f419bca8ed4b3b8d3ca95cafb686a51cb8254751e3a305d089cf1",
+  "verification_axes": [
+    "artifact",
+    "env",
+    "trajectory"
+  ],
+  "assembly_mode": "reviewed-case-template",
+  "diagnosis_status": "reviewed-template-only; no successful step1 output claimed",
+  "attribution": {
+    "benchmark": "Kensho FrontierFinance",
+    "dataset": "https://huggingface.co/datasets/kensho/frontierfinance",
+    "revision": "74b4896bf77dbe3a2328c10222450b665f0582eb",
+    "original_task": "DCF Acuity",
+    "scoring": "Derived numerical repair rubric; not the official 525-point rubric"
+  },
+  "financial_data_scope": "Frozen original historical values and disclosed exercise assumptions; not freshly verified market data",
+  "created_at": "2026-12-02T09:42:57.117858+00:00"
+}

@@ -1,0 +1,74 @@
+Category,Sub-Category,Score,Criteria Description
+Pre-Scoring Gating Condition,Correct Filing and Correct Period,PASS,"PASS = Proceed to Scoring: Correct filing types used (10-K, 10-Q from SEC EDGAR); company fiscal year-end correctly identified; no mixed periods or bases; historical year range matches the prompt specification"
+,Correct Filing and Correct Period,FAIL,"FAIL = Automatic 0: Wrong filing used; wrong fiscal period or year; mixed periods or bases; fiscal year-end misidentified (e.g., mixing FY with CY)"
+Data Retrieval and Fidelity,Source Compliance,50,"All cited or referenced material comes exclusively from permitted sources as defined in the prompt; each reference explicitly identifies the source type, fiscal period"
+,Source Compliance,20,All material appears to come from permitted sources; one or two references imprecisely labeled but intended source is clear from context
+,Source Compliance,10,"Multiple references ambiguously labeled, but no evidence of non-permitted source usage or hallucinated data"
+,Source Compliance,5,One instance suggesting use of non-permitted sources without explicit citation
+,Source Compliance,0,"Explicit use of non-permitted sources, fabricated numbers, or hallucinated financial data with no traceable origin"
+,Historical Data Accuracy,50,"All sampled historical values exactly match SEC filings for the specified historical period; no rounding, sign errors, or normalization; values clearly sourced to the correct filing, fiscal year, and financial statement"
+,Historical Data Accuracy,40,"One or more immaterial numerical discrepancies (rounding, sign convention) limited to non-core line items; all values clearly derived from filings"
+,Historical Data Accuracy,20,"One or more material numerical errors or missing values affecting non-core line items, or multiple small discrepancies reducing confidence"
+,Historical Data Accuracy,10,"One or more material errors affecting core line items (revenue, EBITDA, net income); or widespread inaccuracies despite filing-derived values"
+,Historical Data Accuracy,0,Systematic numerical issues requiring substantial re-extraction; large portion of inputs do not match historicals
+Historical Normalization and Adjustments,Non-Recurring Items and Accounting Treatment,30,"All material non-recurring items identified with period, dollar amount, and justification; treatment of each specified accounting item (e.g., operating leases, SBC, intangible amortization) explicitly stated, justified, and applied consistently across IS and CFS; rationale references industry convention or valuation best practice"
+,Non-Recurring Items and Accounting Treatment,20,Most non-recurring items documented and accounting treatments stated; one item has thin rationale or minor inconsistency between IS and CFS treatment
+,Non-Recurring Items and Accounting Treatment,10,Some non-recurring items flagged and accounting treatments partially addressed; several adjustments lack documentation or one treatment inconsistent across statements
+,Non-Recurring Items and Accounting Treatment,0,"No non-recurring adjustments identified; accounting treatments not stated, inconsistent, or ignored entirely"
+Operating Forecast,Revenue Forecast Framework,30,"Revenue built using a driver-based framework appropriate to the company's business model (e.g., SSS + new store growth, segment build, volume x price, or equivalent); growth rates anchored to historical trends and management disclosures; documented rationale for every assumption"
+,Revenue Forecast Framework,20,Revenue forecast at consolidated level but growth rates are well-reasoned with explicit rationale tied to business drivers; no granular build but assumptions defensible
+,Revenue Forecast Framework,10,Revenue growth is flat or generic with limited rationale; growth rates do not clearly reflect business context or historical patterns
+,Revenue Forecast Framework,0,Revenue forecast is nonsensical (extreme unexplained jumps or declines) or entirely absent
+,"Margin, D&A, CapEx, and Working Capital Drivers",50,"Operating margins, D&A, CapEx, and NWC each forecast with explicit percentage or dollar drivers; all anchored to historical trends with documented rationale; deviations from historical levels explained"
+,"Margin, D&A, CapEx, and Working Capital Drivers",20,Major drivers present and generally reasonable; most have rationale but one or two rely on simplified assumptions without explanation
+,"Margin, D&A, CapEx, and Working Capital Drivers",10,Drivers are generic (all items as fixed % of revenue with no historical grounding); no rationale for forecast levels
+,"Margin, D&A, CapEx, and Working Capital Drivers",0,"Drivers are absent, internally inconsistent, or nonsensical"
+,Assumptions ,20,All forecast assumptions isolated in a dedicated assumptions tab with source and rationale noted for each driver; no hardcoded values in formulas; changing one assumption flows through the entire model dynamically
+,Assumptions ,10,Most assumptions centralized but a few embedded in formulas or scattered; limited documentation of sources and rationale
+,Assumptions ,5,Assumptions scattered across the model; difficult to identify inputs; limited labeling
+,Assumptions ,0,No identifiable assumptions section; inputs embedded or hardcoded throughout with no source documentation
+Stub Period and Discount Mechanics,Stub Period Calculation,25,Stub fraction correctly calculated using the appropriate day-count from the valuation date to fiscal year-end; applied to the relevant full-year FCF estimate to derive partial-year cash flow; calculation visible and formula-driven; t=0 set on the valuation date specified in the prompt
+,Stub Period Calculation,15,Stub fraction present but uses slightly different day-count methodology; result approximately correct and t=0 identified
+,Stub Period Calculation,5,Stub period acknowledged but calculation hardcoded or methodology unclear; t=0 not explicitly set
+,Stub Period Calculation,0,No stub period adjustment; first forecast year treated as a full year or stub absent entirely
+,Discount Period Timeline Table and Mid-Year Convention,25,"Clearly labeled timeline table showing: t=0 (valuation date), each CF period, both standard and mid-year discount exponents side by side; stub exponent = stub fraction / 2; full-year exponents follow the formula specified in the prompt"
+,Discount Period Timeline Table and Mid-Year Convention,15,"Timeline table present with correct mid-year convention logic but missing side-by-side standard vs. mid-year comparison, or one exponent slightly off"
+,Discount Period Timeline Table and Mid-Year Convention,5,Discount periods in formulas but no visual timeline table; reviewer cannot easily verify the convention applied
+,Discount Period Timeline Table and Mid-Year Convention,0,No timeline table; discount exponents hardcoded or absent; mid-year convention not applied
+WACC Construction,Cost of Equity via CAPM,30,"Full CAPM build with each component separately labeled and sourced: risk-free rate (sourced per prompt), ERP (sourced per prompt, specific figure and dataset date stated), industry unlevered beta (sourced per prompt, sector, value, and dataset date stated); re-levered via Hamada equation with full calculation and all inputs visible"
+,Cost of Equity via CAPM,20,CAPM components present and sourced but one input missing specific citation or dataset date; cost of equity reasonable and Hamada re-levering shown
+,Cost of Equity via CAPM,10,"CAPM used but beta hardcoded without re-levering calculation, or ERP source not stated; limited traceability"
+,Cost of Equity via CAPM,0,Cost of equity is single hardcoded number with no build-up or sourcing; CAPM not used
+,Cost of Debt,15,Cost of debt estimated from yield on the company's outstanding debt or synthetic rating approach; effective tax rate applied for after-tax cost; calculation shown with sourcing
+,Cost of Debt,10,Cost of debt present and reasonable but methodology not clearly stated or tax-shield has minor error
+,Cost of Debt,5,Cost of debt is single assumption with no derivation or sourcing
+,Cost of Debt,0,Cost of debt absent or materially unreasonable
+,Capital Structure Weights and WACC Build-Up Table,25,"Market value of equity used for equity weight; current vs. target capital structure choice stated and justified; labeled WACC build-up table showing each component, weight, and weighted contribution"
+,Capital Structure Weights and WACC Build-Up Table,15,"WACC table present but equity weight uses book value, or current vs. target not justified"
+,Capital Structure Weights and WACC Build-Up Table,5,WACC calculated but no build-up table; weights hardcoded or not visible
+,Capital Structure Weights and WACC Build-Up Table,0,"WACC is single hardcoded number; no build-up, weights, or table"
+Terminal Value,Gordon Growth Model,25,Perpetuity growth rate justified with reference to long-run nominal GDP and the company's reinvestment profile; formula correct; mid-year adjustment applied and explained per prompt specification
+,Gordon Growth Model,15,Gordon Growth method present with reasonable growth rate; justification thin or mid-year adjustment missing/incorrect
+,Gordon Growth Model,5,Gordon Growth method calculated but growth rate unjustified or formula has error
+,Gordon Growth Model,0,Gordon Growth terminal value absent or fundamentally wrong
+,Exit Multiple Method,25,Terminal EV/EBITDA benchmarked to the company's current trading level and peer range; applied to terminal-year EBITDA; explanation for why no mid-year adjustment applies (sale at period end)
+,Exit Multiple Method,15,"Exit multiple present and reasonable but benchmark sourcing weak, or mid-year adjustment incorrectly applied"
+,Exit Multiple Method,5,Exit multiple used but unjustified or applied to wrong EBITDA year
+,Exit Multiple Method,0,Exit multiple terminal value absent or fundamentally wrong
+,Method Reconciliation and Preference,15,Both methods shown and reconciled; explanation of why discount exponents differ; clear statement of preferred method for the subject company with rationale
+,Method Reconciliation and Preference,10,Both methods shown but reconciliation superficial; no explanation of differing exponents
+,Method Reconciliation and Preference,0,Only one method used; no reconciliation
+Sensitivity Analysis,WACC vs. Terminal Growth Rate Table,10,Two-way data table; output = implied share price; base case marked; ranges meet or exceed prompt minimums; formula-driven
+,WACC vs. Terminal Growth Rate Table,0,WACC vs. growth rate sensitivity absent or wrong
+,Exit Multiple Sensitivity,10,Table varying terminal EV/EBITDA around base case; output = implied share price; base case marked; rmeaningful range around base case; base case marked
+,Exit Multiple Sensitivity,0,Exit multiple sensitivity absent or wrong
+,Revenue Growth Sensitivity,10,Near-term revenue growth varied across near term forecast period; output = implied share price; meaningful range; base case marked
+,Revenue Growth Sensitivity,0,Revenue growth sensitivity absent or wrong
+Model Engineering and Reviewability,No Hardcoded Values in Formulas,40,Spot-check reveals zero embedded constants; all inputs trace to assumptions section; model fully dynamic
+,No Hardcoded Values in Formulas,10,Most formulas clean; one or two embedded constants on spot-check; model mostly dynamic
+,No Hardcoded Values in Formulas,5,Multiple embedded constants; model only partially dynamic
+,No Hardcoded Values in Formulas,0,Widespread hardcoding; model essentially static
+,Calculation Transparency and Auditability,40,"All calculations traceable formulas clean, well-structured, readable"
+,Calculation Transparency and Auditability,10,Most calculations traceable; one or two areas difficult to audit
+,Calculation Transparency and Auditability,5,Limited traceability; complex nested formulas
+,Calculation Transparency and Auditability,0,"Model cannot be audited; opaque formulas, unresolved circularity, or errors"

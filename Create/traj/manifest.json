@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "case_id": "gpt-6.1-sol-acuity-r1",
+  "original_run": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1",
+  "prepared_at": "2026-12-02T07:46:10.800739+00:00",
+  "turn_count": 40,
+  "source_event_count": 132,
+  "internal_reasoning_included": false,
+  "prior_reviews_included": false,
+  "files": [
+    {
+      "source_id": "task:prompt",
+      "path": "task.md",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/workspace/TASK.md",
+      "sha256": "9cd0358647b466cc08d4227288ce15b2a6c80ff14af7749e080eb7017b5756df"
+    },
+    {
+      "source_id": "rubric:dcf",
+      "path": "rubric.csv",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/rubrics/dcf_rubric.csv",
+      "sha256": "29399b4fc52fad14e00e21835c5ac289042a038d6e30b4c46bc4c8622bd51d5e"
+    },
+    {
+      "source_id": "run:summary",
+      "path": "run_summary.json",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/summary.json",
+      "sha256": "4add3800b78085166f2c17b4d1fa86b7b802a7a4b4b416b6e8ed5fda1b08c757"
+    },
+    {
+      "source_id": "run:config",
+      "path": "run_config.json",
+      "origin": null,
+      "sha256": "7b715b3c157ba64dc90fd69c53d63ceea4e714296dfd6806036b2e658135c4b3"
+    },
+    {
+      "source_id": "turn:1",
+      "path": "turns/turn_0001.txt",
+      "origin": null,
+      "sha256": "606107986c72a8ab2dbee60b6cf2d67e94810f6a0f32acb8c99ba5a9ac097c75"
+    },
+    {
+      "source_id": "turn:2",
+      "path": "turns/turn_0002.txt",
+      "origin": null,
+      "sha256": "789d48160619c5ec5b850f7c1409b71530c7d614abb9f19141d4f250488605bd"
+    },
+    {
+      "source_id": "turn:3",
+      "path": "turns/turn_0003.txt",
+      "origin": null,
+      "sha256": "bfca8737a25ceeb29aa80c8edca0dc378ef46b5ca986b57dc70cb8050b04e0ae"
+    },
+    {
+      "source_id": "turn:4",
+      "path": "turns/turn_0004.txt",
+      "origin": null,
+      "sha256": "1ab734fef43046ec9a4622e61c201fe2ca51bc36df68545a5be6b46dde6c30b6"
+    },
+    {
+      "source_id": "turn:5",
+      "path": "turns/turn_0005.txt",
+      "origin": null,
+      "sha256": "0c3ae01deb0276149fbe11430833e61a382ea342bd3ad81e902e9fe336ad1205"
+    },
+    {
+      "source_id": "turn:6",
+      "path": "turns/turn_0006.txt",
+      "origin": null,
+      "sha256": "a05a1f725d540c29828902e647bd1d7b3ce8242fb4e79c3cb6d2a3adbb8cc542"
+    },
+    {
+      "source_id": "turn:7",
+      "path": "turns/turn_0007.txt",
+      "origin": null,
+      "sha256": "e5de2e4422b9d3893ec801b21904f28328348b56192ccf618fe8140ff6cb5d67"
+    },
+    {
+      "source_id": "turn:8",
+      "path": "turns/turn_0008.txt",
+      "origin": null,
+      "sha256": "818c2065ca758d8d6b689157466171cf6a38b19bc28d213c740bae6c4c5f29ec"
+    },
+    {
+      "source_id": "turn:9",
+      "path": "turns/turn_0009.txt",
+      "origin": null,
+      "sha256": "6c8ba1e737186ee00c36f502748ae5ae4eca89a0cd8f001e0a8ade98d40a8ed2"
+    },
+    {
+      "source_id": "turn:10",
+      "path": "turns/turn_0010.txt",
+      "origin": null,
+      "sha256": "e7d1c283d00ccb6d8d76c763877f462c417d8fee689a21ac3ffc623b3e2c6fa0"
+    },
+    {
+      "source_id": "turn:11",
+      "path": "turns/turn_0011.txt",
+      "origin": null,
+      "sha256": "d8c4e7d4cb7aad18d8a3174f758425712e47e7c87569f4f27aaa408a0b328679"
+    },
+    {
+      "source_id": "turn:12",
+      "path": "turns/turn_0012.txt",
+      "origin": null,
+      "sha256": "ed2b545ac9c519ad313caa04c60a444e78e0154592a11e37a44aae237b7e0ae1"
+    },
+    {
+      "source_id": "turn:13",
+      "path": "turns/turn_0013.txt",
+      "origin": null,
+      "sha256": "6f1dfd886399b469e3420123a3ecfcd723207bcf136daec5c41e8a04f090a602"
+    },
+    {
+      "source_id": "turn:14",
+      "path": "turns/turn_0014.txt",
+      "origin": null,
+      "sha256": "41f7a6419447af4b2615e8dd9e1839ffd148930dfb9e31c6a2d7e78f0596107f"
+    },
+    {
+      "source_id": "turn:15",
+      "path": "turns/turn_0015.txt",
+      "origin": null,
+      "sha256": "e84ec6b389e624fe56d33b2f57aae73ea6dab54397ae008c0fdc4361e5edad68"
+    },
+    {
+      "source_id": "turn:16",
+      "path": "turns/turn_0016.txt",
+      "origin": null,
+      "sha256": "1a1569877e373767dfd2a8a28a3d67a9b95096579dd3ec75d5659e44e2357087"
+    },
+    {
+      "source_id": "turn:17",
+      "path": "turns/turn_0017.txt",
+      "origin": null,
+      "sha256": "5a287f7ee794da02a7eb63e47c96e0d0afd4f83092867badd443154e60c9c5d0"
+    },
+    {
+      "source_id": "turn:18",
+      "path": "turns/turn_0018.txt",
+      "origin": null,
+      "sha256": "c9aeb8222d75a7a854d1abd3681e06fbb5bf7896353ef050fd50ff9ca1923657"
+    },
+    {
+      "source_id": "turn:19",
+      "path": "turns/turn_0019.txt",
+      "origin": null,
+      "sha256": "191eef9476d7787eedd0aeeb35d053331b79205000d0a702604dbe2dc9ff3e98"
+    },
+    {
+      "source_id": "turn:20",
+      "path": "turns/turn_0020.txt",
+      "origin": null,
+      "sha256": "be88c2fb3cece4d22869a0acc4b91021321c03d2f625c11272368a780424e40d"
+    },
+    {
+      "source_id": "turn:21",
+      "path": "turns/turn_0021.txt",
+      "origin": null,
+      "sha256": "babe0faa5dc5f9506b65e7e6710f2515cc6343b4c59803a92088ba88cddab036"
+    },
+    {
+      "source_id": "turn:22",
+      "path": "turns/turn_0022.txt",
+      "origin": null,
+      "sha256": "9944f2434c2582dd34d7c89315fe76b4e9b7e90fac1c6f9ca84ee05c22576b9b"
+    },
+    {
+      "source_id": "turn:23",
+      "path": "turns/turn_0023.txt",
+      "origin": null,
+      "sha256": "3cfb5783001f218e98235b4b016ad0c821405c82ccd9e8710ded8a2c520b3d18"
+    },
+    {
+      "source_id": "turn:24",
+      "path": "turns/turn_0024.txt",
+      "origin": null,
+      "sha256": "3c0f479bcfb39216d34f4ed1d27b50351da31ec743abbd34e548d49213577615"
+    },
+    {
+      "source_id": "turn:25",
+      "path": "turns/turn_0025.txt",
+      "origin": null,
+      "sha256": "737f55f524becf2e8320b162701e2e643f3d239d1fb02c5665b6a9ceddee3002"
+    },
+    {
+      "source_id": "turn:26",
+      "path": "turns/turn_0026.txt",
+      "origin": null,
+      "sha256": "86abf12cd37f7668bfd61361ab07b23eceb3cb2d28c096a36f404c6783cd17d4"
+    },
+    {
+      "source_id": "turn:27",
+      "path": "turns/turn_0027.txt",
+      "origin": null,
+      "sha256": "50409b2195cf93273bf276335f030febf77bedb55fb0bb1f1949c5e22520b17b"
+    },
+    {
+      "source_id": "turn:28",
+      "path": "turns/turn_0028.txt",
+      "origin": null,
+      "sha256": "ed658777f335af5f0b15251c3942b3fd02cb6cfaf41cec3aec54be06a2a082f8"
+    },
+    {
+      "source_id": "turn:29",
+      "path": "turns/turn_0029.txt",
+      "origin": null,
+      "sha256": "622688c0efc5119249212f3e1cc0065e3716a5c6d55861cec214e48a4f78d98c"
+    },
+    {
+      "source_id": "turn:30",
+      "path": "turns/turn_0030.txt",
+      "origin": null,
+      "sha256": "898271bfd03f93d1778161223747d27d072bebd569e1fb9cf6b18555637bb297"
+    },
+    {
+      "source_id": "turn:31",
+      "path": "turns/turn_0031.txt",
+      "origin": null,
+      "sha256": "153c84b8989cd91b94d5d51483cbeacf051adb09daf1b3f459a32284e002b421"
+    },
+    {
+      "source_id": "turn:32",
+      "path": "turns/turn_0032.txt",
+      "origin": null,
+      "sha256": "11abad80810a1bf3ab6c02236ed6d4634fe6aca9f3bf38bc927e2cb69948b4c1"
+    },
+    {
+      "source_id": "turn:33",
+      "path": "turns/turn_0033.txt",
+      "origin": null,
+      "sha256": "1e4f1d4a591507922830331b459d7c0a7223e973f822d74cd7fb82e8152f62c0"
+    },
+    {
+      "source_id": "turn:34",
+      "path": "turns/turn_0034.txt",
+      "origin": null,
+      "sha256": "bc52863bacfa746e312ab078d8aae437f431ab5dd0fbb8835faadb9512e68c59"
+    },
+    {
+      "source_id": "turn:35",
+      "path": "turns/turn_0035.txt",
+      "origin": null,
+      "sha256": "777414869c82706fd0f788f92a8df6230811a6a2b3ab9eed3839788cced9b3a3"
+    },
+    {
+      "source_id": "turn:36",
+      "path": "turns/turn_0036.txt",
+      "origin": null,
+      "sha256": "4b880f7403a2d60f0f566c4d9c5aee2c23bdf8fbfe0a5a59562dac537d0bfdfc"
+    },
+    {
+      "source_id": "turn:37",
+      "path": "turns/turn_0037.txt",
+      "origin": null,
+      "sha256": "abf47038b7b285ec2449bae658680c9b608746797f84135bc6cfbe0a6121c334"
+    },
+    {
+      "source_id": "turn:38",
+      "path": "turns/turn_0038.txt",
+      "origin": null,
+      "sha256": "124cd8c148c94a757e567b034b1d90a28a7a47d9dfd9ca65a5141810e27f9c2b"
+    },
+    {
+      "source_id": "turn:39",
+      "path": "turns/turn_0039.txt",
+      "origin": null,
+      "sha256": "535d1b92658c5ac8947e2a29fba18947808f34149db733bfd94866aeb8ddf1fc"
+    },
+    {
+      "source_id": "turn:40",
+      "path": "turns/turn_0040.txt",
+      "origin": null,
+      "sha256": "dcdd93f9fc1ac5a3085d218d494bfe6042a8e072d46d9510b6ca527933adaf5d"
+    },
+    {
+      "source_id": "artifact:submitted/AYI_DCF.xlsx",
+      "path": "artifacts/submitted/AYI_DCF.xlsx",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/submitted/AYI_DCF.xlsx",
+      "sha256": "391d47248f0796888b05baab20e701fd270f71edb54c8c2c9711f13554d66bcf"
+    },
+    {
+      "source_id": "artifact:submitted/README.md",
+      "path": "artifacts/submitted/README.md",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/submitted/README.md",
+      "sha256": "3135bbbdccb507f59accb7d0a81c57a5d567d9187a31d85d35ae258a61414b5c"
+    },
+    {
+      "source_id": "artifact:workspace/build.py",
+      "path": "artifacts/workspace/build.py",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/workspace/build.py",
+      "sha256": "0f3521efa9d0fcbee98e71acad682a9907545d75f67646402bf7a043f4e66270"
+    },
+    {
+      "source_id": "artifact:workspace/xq.py",
+      "path": "artifacts/workspace/xq.py",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/workspace/xq.py",
+      "sha256": "1a7b2b8ed3c4a68203c26fcb182de7caf30439544421bc84281e8e26dc6e2f69"
+    },
+    {
+      "source_id": "artifact:workspace/filings/10K_FY2025.htm",
+      "path": "artifacts/workspace/filings/10K_FY2025.htm",
+      "origin": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1/workspace/filings/10K_FY2025.htm",
+      "sha256": "c32235062b959a193ceb89202cfe253cc6717b076f32325a073c5a02ca197cd6"
+    }
+  ]
+}

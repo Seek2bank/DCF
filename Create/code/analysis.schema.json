@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "case_id", "summary", "execution_outcome", "findings", "corrected_workflow", "learning_objectives", "limitations", "ready_for_question_generation"],
+  "properties": {
+    "schema_version": {"type": "string", "enum": ["1.0"]},
+    "case_id": {"type": "string", "minLength": 1},
+    "summary": {"type": "string", "minLength": 1},
+    "execution_outcome": {"type": "string", "minLength": 1},
+    "findings": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/finding"}},
+    "corrected_workflow": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/step"}},
+    "learning_objectives": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "ready_for_question_generation": {"type": "boolean"}
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "location", "quote", "explanation"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "location": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 3},
+        "explanation": {"type": "string", "minLength": 1}
+      }
+    },
+    "check": {
+      "type": "object", "additionalProperties": false,
+      "required": ["name", "procedure", "pass_condition"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "procedure": {"type": "string", "minLength": 1},
+        "pass_condition": {"type": "string", "minLength": 1}
+      }
+    },
+    "finding": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "category", "severity", "confidence", "title", "observed_behavior", "root_cause", "consequence", "evidence", "correct_behavior", "acceptance_checks", "skills_to_train"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "category": {"type": "string", "enum": ["data_retrieval", "financial_reasoning", "implementation", "verification", "environment", "budget", "reporting"]},
+        "severity": {"type": "string", "enum": ["critical", "major", "minor"]},
+        "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
+        "title": {"type": "string", "minLength": 1},
+        "observed_behavior": {"type": "string", "minLength": 1},
+        "root_cause": {"type": "string", "minLength": 1},
+        "consequence": {"type": "string", "minLength": 1},
+        "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}},
+        "correct_behavior": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "acceptance_checks": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/check"}},
+        "skills_to_train": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "step": {
+      "type": "object", "additionalProperties": false,
+      "required": ["step", "action", "validation"],
+      "properties": {
+        "step": {"type": "integer", "minimum": 1},
+        "action": {"type": "string", "minLength": 1},
+        "validation": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "files": [
+    {
+      "path": "AUTHORING.md",
+      "sha256": "62814b6c3d991f5001a5fbd42aebd93d0f580becdcadde232c0a25ac4bba0bea"
+    },
+    {
+      "path": "environment/Dockerfile",
+      "sha256": "51de6d18c72a31f21ae20b63f00cd4c79b59249abd9629007d3afa13ac7c5efc"
+    },
+    {
+      "path": "environment/data/broken.xlsx",
+      "sha256": "391d47248f0796888b05baab20e701fd270f71edb54c8c2c9711f13554d66bcf"
+    },
+    {
+      "path": "environment/data/inputs.json",
+      "sha256": "3943fe11ab93363c8339e4b41a0e26409384cf13f404736f6819be445e26fc08"
+    },
+    {
+      "path": "environment/data/original_build.py",
+      "sha256": "0f3521efa9d0fcbee98e71acad682a9907545d75f67646402bf7a043f4e66270"
+    },
+    {
+      "path": "environment/vendor/rewardkit/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "environment/vendor/rewardkit/README.md",
+      "sha256": "442cafe88453167b2892fa2d6d9ce24f74d77364fcf5c855848a45c5d79d465c"
+    },
+    {
+      "path": "environment/vendor/rewardkit/pyproject.toml",
+      "sha256": "6c81e6593d7ad06a14f010fc72eb3bba0264855eae4722071ef3499336dc6d1a"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/__init__.py",
+      "sha256": "03a0f0d95f8e246c51373265a6c1dbe0d1e5a547b2236188ee66bf7a3bbea092"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/__main__.py",
+      "sha256": "54957dbd2702fd7a00a600b7cbb42c750e225055b5991f2e09d8435d13158233"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/agents.py",
+      "sha256": "780915b1d9504e0438a53ad95a13150f2c53ec27c8ea6835eb0a99d781afd196"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/compare.py",
+      "sha256": "42044f6a10fbd65c72cbcb41abd61559636b26025a9529df284312f809989150"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/__init__.py",
+      "sha256": "720405c9e8448d57abf5ceced328510b94eda684a16c67a08c5feaada3139206"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/_command.py",
+      "sha256": "d4eb25c11058600163be6f53217796cd3d23068d6512e08d87649607602b79dd"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/_trajectory.py",
+      "sha256": "c4d1edfe1630c18be168d0326c8e048f0ce3493f2e60f2ec810644cbe0df337b"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/command_output_contains.py",
+      "sha256": "ff2efd4ad29caa4881ee8545cf64a540bd2956ec28c1a602363731985ea9a46a"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/command_output_matches.py",
+      "sha256": "45c661800ad79579fa56a9394aa78483ce8b8708e9fd5c3e0b20ff73741df2d6"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/command_output_matches_regex.py",
+      "sha256": "8cb9a55a291177144a5a83e2d6f41d91fa7965c7d496a31fcec8919e15d13849"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/command_succeeds.py",
+      "sha256": "16b6fd82ae2f88b02c0102ac4c938539d14d720906c7fdd1d5cf881675cff3d8"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/csv_cell_equals.py",
+      "sha256": "4f41c0733975a74f6896c472428420a9624bcd0e10091f32a53ae21e39e3c43f"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/diff_ratio.py",
+      "sha256": "e0747454046e63cd9d3f352a1b87e8db45c9db14563e65f26032df0a1eff29be"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/file_contains.py",
+      "sha256": "11a0c8c574ea0a2fdaa6e324d749af91ca0d9979c3939cf9a9a9b1867cb01894"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/file_contains_regex.py",
+      "sha256": "f05b65ab7c0461f196f0541b1e4139b391ae3d39e4f8f667751328c546d448c6"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/file_exists.py",
+      "sha256": "ccde3691345e09a98f2dc1c1d1cd33cab7455fff33195809703a268a14e4292e"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/file_matches.py",
+      "sha256": "f375369117f00a0674e79c719309d3f7ac06c599dd162eca4f013dddfbb1be03"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/file_not_exists.py",
+      "sha256": "1917108b5871753f7c4c8471962b066e27da4147151d497a78e62bd7e3c566df"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/files_equal.py",
+      "sha256": "443b3f539cddc0b77b0b4ff4c82910f9fd1a9b98480a41035327c9d9b684ff17"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/http_response_contains.py",
+      "sha256": "42e689f860d12d7b1298c6af0af3a78460d6bb0cc9e7a401e19e1ca1c9b5fa87"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/http_status_equals.py",
+      "sha256": "65be9ef624510ba08fa492a26d419adb0af92f01f9654541f13c244f0a2e07cc"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/image_similarity.py",
+      "sha256": "6a69b3197f8208d500a7086f310d2142d073ec447ec1451e82207c89adfc1a99"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/image_size_equals.py",
+      "sha256": "913a7c29eaafb0ea13d829d0a25f90d9770fd29249fd9175bdd78e016e0b3c8b"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/json_key_equals.py",
+      "sha256": "be4eb6afb3a41b3f6de52a4557a0ebe05674122439198399e0a3684767a2084c"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/json_path_equals.py",
+      "sha256": "a71e3b6acbabd50ba01e9502c1dfa76c7f6c3fdc8075afc71d5f16a0e57f227c"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/sqlite_query_equals.py",
+      "sha256": "0d69c0c3c046d19a60b54f850e274a564f132594ac0323a4f803d49de28cd435"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/trajectory_tool_not_used.py",
+      "sha256": "562142942002b20e27051e82337bb076b5817f3fc3abd862ffbea3fa01575e24"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/trajectory_tool_used.py",
+      "sha256": "79f0fcbb9a32c99aa4db8ef4ed171977371224611a69883d18056d08cada6dc3"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/trajectory_turn_count.py",
+      "sha256": "86e12dbcddc06ba0fc55bd07119cf5df54ceab34f119ff108263be3c8a5809b1"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/criteria/xlsx_cell_equals.py",
+      "sha256": "d8641a7cd3c0d4266a49ea41d53dad266a7ed8ded12e14ec1db7daf11b6f6c65"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/isolation.py",
+      "sha256": "f615a5e9b9c66bee39c8e7fe7ec1f43b425668ba03a5fd3f5c8d815a2df072b6"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/judges.py",
+      "sha256": "341f4a6e7c29db651749a0d19a72354c25996cef29a9fce4808231c53a69f7c8"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/models.py",
+      "sha256": "2482e2dbfa653d9e9d368857ca58511da016cca9cada767a3ccccb1c25a4d5d4"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/prompts/agent.md",
+      "sha256": "4aa0b8cecff5b12b1440b3723a1df8de02b4082c1283cd703e373c0bb5af134d"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/prompts/llm.md",
+      "sha256": "23df2f645d7ddc62b5e224e4f296a56fab7e47622aad6d1058676a6b1034af70"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/prompts/llm_trajectory.md",
+      "sha256": "7b962aea78e148c6e90d40d35e23157f0265ac2a53b2cd38fa80b20375fd166b"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/reward.py",
+      "sha256": "51eae6a7fcd35c6c4d85478389cddb52e34d03393a3fb8aa70ad6e7d4a4662ce"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/runner.py",
+      "sha256": "4040f3ddae8d11ff45731ed583a3729f3301e342f475908f8979f8c4973ac970"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/session.py",
+      "sha256": "afc7ca901a644dd0d93a314427327ce56122078adca10c2c7e57f396d6af4407"
+    },
+    {
+      "path": "environment/vendor/rewardkit/src/rewardkit/trajectory.py",
+      "sha256": "0728bebc5a59d27353ac09660d19156482e39fa9b1897822f92388e93a1f09a6"
+    },
+    {
+      "path": "instruction.md",
+      "sha256": "f79c40d7c8ad72f2f41300f377a0bfd638be79559e80433d376150018a84ca59"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "ada1551ff063885d6cacef565c266b47a6677d01dd19647cdcf119268a1d6e55"
+    },
+    {
+      "path": "solution/build.py",
+      "sha256": "97b92f2f53b7e6e898012efa98c2447327431c45b65d5cfb884233159976cc05"
+    },
+    {
+      "path": "solution/model.py",
+      "sha256": "b1a5fe6e026f8b594eba160cfb60bf2b5b4e577f4b4e44f89ebe92df1e347ebd"
+    },
+    {
+      "path": "solution/solve.sh",
+      "sha256": "7ce031ff862ddddfc1c689d023b295b2fd3c8d9a856beb01af1502a6789a39c8"
+    },
+    {
+      "path": "task.toml",
+      "sha256": "671a37dced93253fd789f807a7b7398f3f83de6dcc365daa0665571e368efc28"
+    },
+    {
+      "path": "tests/broken.xlsx",
+      "sha256": "391d47248f0796888b05baab20e701fd270f71edb54c8c2c9711f13554d66bcf"
+    },
+    {
+      "path": "tests/criteria.py",
+      "sha256": "fd755921a149938feddda105fcf14bbdd8eae83120cb2859e1d4e2d084465de4"
+    },
+    {
+      "path": "tests/env_baseline.json",
+      "sha256": "580853ade1c18208ad2505d7e8551c572ccd2f9a4458ff7b9f94b0e23ff02a4b"
+    },
+    {
+      "path": "tests/finance/checks.py",
+      "sha256": "ef37b22b2691dc522ecc6a3f2ac6ed7ce00f36d8707d302b3c9a60a28531e33f"
+    },
+    {
+      "path": "tests/inputs.json",
+      "sha256": "3943fe11ab93363c8339e4b41a0e26409384cf13f404736f6819be445e26fc08"
+    },
+    {
+      "path": "tests/reference.py",
+      "sha256": "b1a5fe6e026f8b594eba160cfb60bf2b5b4e577f4b4e44f89ebe92df1e347ebd"
+    },
+    {
+      "path": "tests/task_instruction.md",
+      "sha256": "f79c40d7c8ad72f2f41300f377a0bfd638be79559e80433d376150018a84ca59"
+    },
+    {
+      "path": "tests/test.sh",
+      "sha256": "7f214b3083ae3d4c6cdb15b243db487352806dd941abb58ff4ba0dc479098315"
+    },
+    {
+      "path": "tests/verifiers/README.md",
+      "sha256": "b980d1167ae41dc60b673b73772807507bee9d99f2082ad95a66a23685f77efb"
+    },
+    {
+      "path": "tests/verifiers/__init__.py",
+      "sha256": "9f6dc79c664d26e52ffb142379665b8ff5c2c8be0d3c47fccbc6949a4f96524d"
+    },
+    {
+      "path": "tests/verifiers/artifact.py",
+      "sha256": "b97c454f703c1a9b6f73b9ba9ab73a4c1d4782d030aab5ec1f54dab22fb62aea"
+    },
+    {
+      "path": "tests/verifiers/calibration.py",
+      "sha256": "239f3e33db492c18e188f593908f0260ee969134cccea9f28bd4626a7230524c"
+    },
+    {
+      "path": "tests/verifiers/check_transport.py",
+      "sha256": "22c0e0ff5f2a2753e0b088a906d5055ac26901e5ffc41712b026419fc8f75d84"
+    },
+    {
+      "path": "tests/verifiers/codex_backend.py",
+      "sha256": "77ea967ef9bd5e918d3650899a36356213c84629624bbcc0c5ca53ab88e3cb80"
+    },
+    {
+      "path": "tests/verifiers/common.py",
+      "sha256": "1bea68fe86ecaaf014c92e1a7cb17fb73b6850538e31e599462dcf3bcce05f8d"
+    },
+    {
+      "path": "tests/verifiers/discrimination.py",
+      "sha256": "9f9036524888e37720974e826384161fef8fa21222a5b69ed01e107f407d6a5c"
+    },
+    {
+      "path": "tests/verifiers/env.py",
+      "sha256": "6686fdf98b1be4b935dad9889d569432a0cec48b8d057d044389fdc7e9ceac90"
+    },
+    {
+      "path": "tests/verifiers/iterate.py",
+      "sha256": "047abd409b9c6d4147da543fc41273cc1bbad5f6f0f88938194b98edc1156658"
+    },
+    {
+      "path": "tests/verifiers/optimize_task.py",
+      "sha256": "3f1cfc83fbcf41360455da6ceaa55839ad101dd2293792971c3536a4dc00403d"
+    },
+    {
+      "path": "tests/verifiers/reader_backend.py",
+      "sha256": "9d1c10af0e6a258a905c921f608a429f5c9d52ce566d8527478a4dd058356229"
+    },
+    {
+      "path": "tests/verifiers/refine_trajectory.py",
+      "sha256": "3acc73b1b40539c6e5a32e229779af6ff6d165b0b2cc6f4b1ba169f872445680"
+    },
+    {
+      "path": "tests/verifiers/run.py",
+      "sha256": "a2a1b41cb541e6c3092f9d97067912f25948f06ca3aa79f080294b317b001c41"
+    },
+    {
+      "path": "tests/verifiers/solver.Dockerfile",
+      "sha256": "e3e4bb4af5328b3780f0a7697cd974d16d95f7c3b172af64c9b511a6dabb5565"
+    },
+    {
+      "path": "tests/verifiers/solver_rollout.py",
+      "sha256": "471050903a40cf62cf03bfbad26439a6fdd8522378143f63afbfe37721f5b0a9"
+    },
+    {
+      "path": "tests/verifiers/trajectory.py",
+      "sha256": "5e9b30c174cb7826327fc6c6637e422a1206bcf09dcf8c1f9964f2e637d38d2c"
+    },
+    {
+      "path": "tests/verifiers/trajectory_rubric.json",
+      "sha256": "4349d908e37f419bca8ed4b3b8d3ca95cafb686a51cb8254751e3a305d089cf1"
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+WORKBOOK submitted/AYI_DCF.xlsx; cached values may be absent or stale. No recalculation has been performed.
+SHEET DCF: rows=103 columns=8
+{"cell": "DCF!A1", "value": "Acuity Inc. (AYI) — DCF Valuation"}
+{"cell": "DCF!B3", "value": "FY2025A"}
+{"cell": "DCF!C3", "value": "FY2026E"}
+{"cell": "DCF!D3", "value": "FY2027E"}
+{"cell": "DCF!E3", "value": "FY2028E"}
+{"cell": "DCF!F3", "value": "FY2029E"}
+{"cell": "DCF!G3", "value": "FY2030E"}
+{"cell": "DCF!H3", "value": "FY2031E"}
+{"cell": "DCF!A5", "value": "Operating Forecast ($mm)"}
+{"cell": "DCF!A6", "value": "ABL revenue"}
+{"cell": "DCF!B6", "value": "=Historical!C4", "cached_value": null}
+{"cell": "DCF!C6", "value": "=B6*(1+C38)", "cached_value": null}
+{"cell": "DCF!D6", "value": "=C6*(1+D38)", "cached_value": null}
+{"cell": "DCF!E6", "value": "=D6*(1+E38)", "cached_value": null}
+{"cell": "DCF!F6", "value": "=E6*(1+F38)", "cached_value": null}
+{"cell": "DCF!G6", "value": "=F6*(1+G38)", "cached_value": null}
+{"cell": "DCF!H6", "value": "=G6*(1+H38)", "cached_value": null}
+{"cell": "DCF!A7", "value": "ABL growth"}
+{"cell": "DCF!C7", "value": "=C38", "cached_value": null}
+{"cell": "DCF!D7", "value": "=D38", "cached_value": null}
+{"cell": "DCF!E7", "value": "=E38", "cached_value": null}
+{"cell": "DCF!F7", "value": "=F38", "cached_value": null}
+{"cell": "DCF!G7", "value": "=G38", "cached_value": null}
+{"cell": "DCF!H7", "value": "=H38", "cached_value": null}
+{"cell": "DCF!A8", "value": "AIS revenue"}
+{"cell": "DCF!B8", "value": "=Historical!C5", "cached_value": null}
+{"cell": "DCF!C8", "value": "=B8*(1+C39)", "cached_value": null}
+{"cell": "DCF!D8", "value": "=C8*(1+D39)", "cached_value": null}
+{"cell": "DCF!E8", "value": "=D8*(1+E39)", "cached_value": null}
+{"cell": "DCF!F8", "value": "=E8*(1+F39)", "cached_value": null}
+{"cell": "DCF!G8", "value": "=F8*(1+G39)", "cached_value": null}
+{"cell": "DCF!H8", "value": "=G8*(1+H39)", "cached_value": null}
+{"cell": "DCF!A9", "value": "AIS growth"}
+{"cell": "DCF!B9", "value": "=B8/Historical!C5-1", "cached_value": null}
+{"cell": "DCF!C9", "value": "=C39", "cached_value": null}
+{"cell": "DCF!D9", "value": "=D39", "cached_value": null}
+{"cell": "DCF!E9", "value": "=E39", "cached_value": null}
+{"cell": "DCF!F9", "value": "=F39", "cached_value": null}
+{"cell": "DCF!G9", "value": "=G39", "cached_value": null}
+{"cell": "DCF!H9", "value": "=H39", "cached_value": null}
+{"cell": "DCF!A10", "value": "Eliminations"}
+{"cell": "DCF!B10", "value": "=Historical!C6", "cached_value": null}
+{"cell": "DCF!C10", "value": "=C40", "cached_value": null}
+{"cell": "DCF!D10", "value": "=D40", "cached_value": null}
+{"cell": "DCF!E10", "value": "=E40", "cached_value": null}
+{"cell": "DCF!F10", "value": "=F40", "cached_value": null}
+{"cell": "DCF!G10", "value": "=G40", "cached_value": null}
+{"cell": "DCF!H10", "value": "=H40", "cached_value": null}
+{"cell": "DCF!A11", "value": "Total revenue"}
+{"cell": "DCF!B11", "value": "=B10/B6-1", "cached_value": null}
+{"cell": "DCF!C11", "value": "=C6+C8+C10", "cached_value": null}
+{"cell": "DCF!D11", "value": "=D6+D8+D10", "cached_value": null}
+{"cell": "DCF!E11", "value": "=E6+E8+E10", "cached_value": null}
+{"cell": "DCF!F11", "value": "=F6+F8+F10", "cached_value": null}
+{"cell": "DCF!G11", "value": "=G6+G8+G10", "cached_value": null}
+{"cell": "DCF!H11", "value": "=H6+H8+H10", "cached_value": null}
+{"cell": "DCF!A12", "value": "Revenue growth"}
+{"cell": "DCF!B12", "value": "=B10/B10", "cached_value": null}
+{"cell": "DCF!C12", "value": "=C11/B11-1", "cached_value": null}
+{"cell": "DCF!D12", "value": "=D11/C11-1", "cached_value": null}
+{"cell": "DCF!E12", "value": "=E11/D11-1", "cached_value": null}
+{"cell": "DCF!F12", "value": "=F11/E11-1", "cached_value": null}
+{"cell": "DCF!G12", "value": "=G11/F11-1", "cached_value": null}
+{"cell": "DCF!H12", "value": "=H11/G11-1", "cached_value": null}
+{"cell": "DCF!A13", "value": "EBIT margin"}
+{"cell": "DCF!B13", "value": "=B14/B10", "cached_value": null}
+{"cell": "DCF!C13", "value": "=C41", "cached_value": null}
+{"cell": "DCF!D13", "value": "=D41", "cached_value": null}
+{"cell": "DCF!E13", "value": "=E41", "cached_value": null}
+{"cell": "DCF!F13", "value": "=F41", "cached_value": null}
+{"cell": "DCF!G13", "value": "=G41", "cached_value": null}
+{"cell": "DCF!H13", "value": "=H41", "cached_value": null}
+{"cell": "DCF!A14", "value": "EBIT"}
+{"cell": "DCF!B14", "value": "=Historical!C8", "cached_value": null}
+{"cell": "DCF!C14", "value": "=C11*C13", "cached_value": null}
+{"cell": "DCF!D14", "value": "=D11*D13", "cached_value": null}
+{"cell": "DCF!E14", "value": "=E11*E13", "cached_value": null}
+{"cell": "DCF!F14", "value": "=F11*F13", "cached_value": null}
+{"cell": "DCF!G14", "value": "=G11*G13", "cached_value": null}
+{"cell": "DCF!H14", "value": "=H11*H13", "cached_value": null}
+{"cell": "DCF!A15", "value": "D&A"}
+{"cell": "DCF!B15", "value": "=Historical!C9", "cached_value": null}
+{"cell": "DCF!C15", "value": "=C11*C42", "cached_value": null}
+{"cell": "DCF!D15", "value": "=D11*D42", "cached_value": null}
+{"cell": "DCF!E15", "value": "=E11*E42", "cached_value": null}
+{"cell": "DCF!F15", "value": "=F11*F42", "cached_value": null}
+{"cell": "DCF!G15", "value": "=G11*G42", "cached_value": null}
+{"cell": "DCF!H15", "value": "=H11*H42", "cached_value": null}
+{"cell": "DCF!A16", "value": "Capex"}
+{"cell": "DCF!B16", "value": "=B10*$B$42", "cached_value": null}
+{"cell": "DCF!C16", "value": "=C11*C43", "cached_value": null}
+{"cell": "DCF!D16", "value": "=D11*D43", "cached_value": null}
+{"cell": "DCF!E16", "value": "=E11*E43", "cached_value": null}
+{"cell": "DCF!F16", "value": "=F11*F43", "cached_value": null}
+{"cell": "DCF!G16", "value": "=G11*G43", "cached_value": null}
+{"cell": "DCF!H16", "value": "=H11*H43", "cached_value": null}
+{"cell": "DCF!A17", "value": "NWC % revenue"}
+{"cell": "DCF!B17", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!C17", "value": "=C44", "cached_value": null}
+{"cell": "DCF!D17", "value": "=D44", "cached_value": null}
+{"cell": "DCF!E17", "value": "=E44", "cached_value": null}
+{"cell": "DCF!F17", "value": "=F44", "cached_value": null}
+{"cell": "DCF!G17", "value": "=G44", "cached_value": null}
+{"cell": "DCF!H17", "value": "=H44", "cached_value": null}
+{"cell": "DCF!A18", "value": "NWC"}
+{"cell": "DCF!B18", "value": "=B10*B17", "cached_value": null}
+{"cell": "DCF!C18", "value": "=C11*C17", "cached_value": null}
+{"cell": "DCF!D18", "value": "=D11*D17", "cached_value": null}
+{"cell": "DCF!E18", "value": "=E11*E17", "cached_value": null}
+{"cell": "DCF!F18", "value": "=F11*F17", "cached_value": null}
+{"cell": "DCF!G18", "value": "=G11*G17", "cached_value": null}
+{"cell": "DCF!H18", "value": "=H11*H17", "cached_value": null}
+{"cell": "DCF!A19", "value": "Change in NWC"}
+{"cell": "DCF!B19", "value": "=0", "cached_value": null}
+{"cell": "DCF!C19", "value": "=C18-B18", "cached_value": null}
+{"cell": "DCF!D19", "value": "=D18-C18", "cached_value": null}
+{"cell": "DCF!E19", "value": "=E18-D18", "cached_value": null}
+{"cell": "DCF!F19", "value": "=F18-E18", "cached_value": null}
+{"cell": "DCF!G19", "value": "=G18-F18", "cached_value": null}
+{"cell": "DCF!H19", "value": "=H18-G18", "cached_value": null}
+{"cell": "DCF!A20", "value": "NOPAT"}
+{"cell": "DCF!B20", "value": "=B14*(1-$B$26)", "cached_value": null}
+{"cell": "DCF!C20", "value": "=C14*(1-$B$27)", "cached_value": null}
+{"cell": "DCF!D20", "value": "=D14*(1-$B$27)", "cached_value": null}
+{"cell": "DCF!E20", "value": "=E14*(1-$B$27)", "cached_value": null}
+{"cell": "DCF!F20", "value": "=F14*(1-$B$27)", "cached_value": null}
+{"cell": "DCF!G20", "value": "=G14*(1-$B$27)", "cached_value": null}
+{"cell": "DCF!H20", "value": "=H14*(1-$B$27)", "cached_value": null}
+{"cell": "DCF!A21", "value": "FCF"}
+{"cell": "DCF!B21", "value": "=B20+B15-B16-B19", "cached_value": null}
+{"cell": "DCF!C21", "value": "=C20+C15-C16-C19", "cached_value": null}
+{"cell": "DCF!D21", "value": "=D20+D15-D16-D19", "cached_value": null}
+{"cell": "DCF!E21", "value": "=E20+E15-E16-E19", "cached_value": null}
+{"cell": "DCF!F21", "value": "=F20+F15-F16-F19", "cached_value": null}
+{"cell": "DCF!G21", "value": "=G20+G15-G16-G19", "cached_value": null}
+{"cell": "DCF!H21", "value": "=H20+H15-H16-H19", "cached_value": null}
+{"cell": "DCF!A25", "value": "Assumptions (yellow cells are inputs; source / rationale in comments)"}
+{"cell": "DCF!A26", "value": "Tax rate"}
+{"cell": "DCF!B26", "value": 0.25, "comment": "FY25 effective tax approximated from SEC: $149.4mm / $680.7mm; normalized for forecast."}
+{"cell": "DCF!A27", "value": "Stub fraction"}
+{"cell": "DCF!B27", "value": 0.5, "comment": "Valuation date 2/28/26 to FY26 end 8/31/26; six months / twelve months."}
+{"cell": "DCF!A28", "value": "Risk-free rate"}
+{"cell": "DCF!B28", "value": 0.04, "comment": "Treasury 10-year yield; 2/28/26 is Saturday, use nearest business-day convention. Source endpoint listed; value is an explicit assumption pending date-specific publication."}
+{"cell": "DCF!A29", "value": "ERP"}
+{"cell": "DCF!B29", "value": 0.0469, "comment": "Damodaran US ERP: 4.69%, January 2026 dataset (US Aa1: 4.69% ERP)."}
+{"cell": "DCF!A30", "value": "Unlevered beta"}
+{"cell": "DCF!B30", "value": 1.15, "comment": "Damodaran Electrical Equipment unlevered beta: 1.15, January 2026 dataset."}
+{"cell": "DCF!A31", "value": "Debt ($mm)"}
+{"cell": "DCF!B31", "value": 896.8, "comment": "FY25 10-K balance outstanding."}
+{"cell": "DCF!A32", "value": "Cash ($mm)"}
+{"cell": "DCF!B32", "value": 422.5, "comment": "FY25 10-K cash balance."}
+{"cell": "DCF!A33", "value": "Diluted shares (mm)"}
+{"cell": "DCF!B33", "value": 38.4, "comment": "Assumption based on latest filing share count; use fully diluted basis."}
+{"cell": "DCF!A34", "value": "Current share price"}
+{"cell": "DCF!B34", "value": 330, "comment": "Explicit valuation-date placeholder assumption; no public 2/28/26 close was available in permitted primary sources."}
+{"cell": "DCF!A35", "value": "Cost of debt pre-tax"}
+{"cell": "DCF!B35", "value": 0.045, "comment": "Approximation using 2.15% notes plus term-loan spread; disclosed debt terms in FY25 10-K."}
+{"cell": "DCF!A36", "value": "Target debt/equity"}
+{"cell": "DCF!B36", "value": "=$B$31/($B$33*$B$34)", "cached_value": null, "comment": "Current capital structure: debt divided by market value of equity (current share price x diluted shares). Uses market equity as requested; share price is a clearly flagged placeholder until refreshed."}
+{"cell": "DCF!A37", "value": "Terminal growth"}
+{"cell": "DCF!B37", "value": 0.025, "comment": "Below long-run nominal GDP; reflects mature lighting plus higher-growth AIS and reinvestment."}
+{"cell": "DCF!A38", "value": "Exit EV/EBITDA"}
+{"cell": "DCF!B38", "value": 15, "comment": "Illustrative benchmark assumption; peer/trading data unavailable from permitted sources as of date."}
+{"cell": "DCF!C38", "value": "=$B$39+(0)*$B$45", "cached_value": null}
+{"cell": "DCF!D38", "value": "=$B$39+(1)*$B$45", "cached_value": null}
+{"cell": "DCF!E38", "value": "=$B$39+(2)*$B$45", "cached_value": null}
+{"cell": "DCF!F38", "value": "=$B$39+(3)*$B$45", "cached_value": null}
+{"cell": "DCF!G38", "value": "=$B$39+(4)*$B$45", "cached_value": null}
+{"cell": "DCF!H38", "value": "=$B$39+(5)*$B$45", "cached_value": null}
+{"cell": "DCF!A39", "value": "ABL growth near-term"}
+{"cell": "DCF!B39", "value": 0.025, "comment": "Historical FY23-FY25 ABL CAGR is negative; assumes stabilization and modest share/product vitality recovery consistent with 10-K strategy."}
+{"cell": "DCF!C39", "value": "=$B$40+(0)*$B$46", "cached_value": null}
+{"cell": "DCF!D39", "value": "=$B$40+(1)*$B$46", "cached_value": null}
+{"cell": "DCF!E39", "value": "=$B$40+(2)*$B$46", "cached_value": null}
+{"cell": "DCF!F39", "value": "=$B$40+(3)*$B$46", "cached_value": null}
+{"cell": "DCF!G39", "value": "=$B$40+(4)*$B$46", "cached_value": null}
+{"cell": "DCF!H39", "value": "=$B$40+(5)*$B$46", "cached_value": null}
+{"cell": "DCF!A40", "value": "AIS growth near-term"}
+{"cell": "DCF!B40", "value": 0.12, "comment": "FY25 AIS growth reflects QSC acquisition; fades from high base, consistent with management strategy and acquired platform expansion."}
+{"cell": "DCF!C40", "value": "=0", "cached_value": null}
+{"cell": "DCF!D40", "value": "=0", "cached_value": null}
+{"cell": "DCF!E40", "value": "=0", "cached_value": null}
+{"cell": "DCF!F40", "value": "=0", "cached_value": null}
+{"cell": "DCF!G40", "value": "=0", "cached_value": null}
+{"cell": "DCF!H40", "value": "=0", "cached_value": null}
+{"cell": "DCF!A41", "value": "EBIT margin"}
+{"cell": "DCF!B41", "value": 0.14, "comment": "FY25 reported 13.0%; assumes productivity and mix support gradual normalization."}
+{"cell": "DCF!C41", "value": "=$B$41+(0)*$B$47", "cached_value": null}
+{"cell": "DCF!D41", "value": "=$B$41+(1)*$B$47", "cached_value": null}
+{"cell": "DCF!E41", "value": "=$B$41+(2)*$B$47", "cached_value": null}
+{"cell": "DCF!F41", "value": "=$B$41+(3)*$B$47", "cached_value": null}
+{"cell": "DCF!G41", "value": "=$B$41+(4)*$B$47", "cached_value": null}
+{"cell": "DCF!H41", "value": "=$B$41+(5)*$B$47", "cached_value": null}
+{"cell": "DCF!A42", "value": "D&A % revenue"}
+{"cell": "DCF!B42", "value": 0.03, "comment": "FY25 D&A 3.1% of revenue; held near recent run-rate."}
+{"cell": "DCF!C42", "value": "=$B$42", "cached_value": null}
+{"cell": "DCF!D42", "value": "=$B$42", "cached_value": null}
+{"cell": "DCF!E42", "value": "=$B$42", "cached_value": null}
+{"cell": "DCF!F42", "value": "=$B$42", "cached_value": null}
+{"cell": "DCF!G42", "value": "=$B$42", "cached_value": null}
+{"cell": "DCF!H42", "value": "=$B$42", "cached_value": null}
+{"cell": "DCF!A43", "value": "Capex % revenue"}
+{"cell": "DCF!B43", "value": 0.016, "comment": "FY25 capex 1.6% of revenue; held near disclosed historical run-rate."}
+{"cell": "DCF!C43", "value": "=$B$43", "cached_value": null}
+{"cell": "DCF!D43", "value": "=$B$43", "cached_value": null}
+{"cell": "DCF!E43", "value": "=$B$43", "cached_value": null}
+{"cell": "DCF!F43", "value": "=$B$43", "cached_value": null}
+{"cell": "DCF!G43", "value": "=$B$43", "cached_value": null}
+{"cell": "DCF!H43", "value": "=$B$43", "cached_value": null}
+{"cell": "DCF!A44", "value": "NWC % revenue"}
+{"cell": "DCF!B44", "value": 0.18, "comment": "Proxy based on operating working-capital intensity; explicit assumption due balance sheet taxonomy."}
+{"cell": "DCF!C44", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!D44", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!E44", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!F44", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!G44", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!H44", "value": "=$B$44", "cached_value": null}
+{"cell": "DCF!A45", "value": "Revenue growth fade"}
+{"cell": "DCF!B45", "value": -0.002, "comment": "Annual fade to mature profile; rationale: converge toward nominal GDP after AIS integration."}
+{"cell": "DCF!A46", "value": "AIS growth fade"}
+{"cell": "DCF!B46", "value": -0.015, "comment": "FY25 AIS growth was acquisition-driven (QSC); fade 150bp p.a. toward a mature 5-6% trajectory consistent with building-management software growth."}
+{"cell": "DCF!A47", "value": "EBIT margin annual step"}
+{"cell": "DCF!B47", "value": 0.002, "comment": "20bp p.a. margin expansion from productivity strategy and mix shift toward higher-margin AIS software/services."}
+{"cell": "DCF!A48", "value": "WACC Build-up / Valuation"}
+{"cell": "DCF!A49", "value": "Re-levered beta"}
+{"cell": "DCF!B49", "value": "=$B$30*(1+(1-$B$26)*$B$36)", "cached_value": null}
+{"cell": "DCF!A50", "value": "Cost of equity"}
+{"cell": "DCF!B50", "value": "=$B$28+$B$49*$B$29", "cached_value": null}
+{"cell": "DCF!A51", "value": "After-tax cost of debt"}
+{"cell": "DCF!B51", "value": "=$B$35*(1-$B$26)", "cached_value": null}
+{"cell": "DCF!A52", "value": "Equity weight"}
+{"cell": "DCF!B52", "value": "=1/(1+$B$36)", "cached_value": null}
+{"cell": "DCF!A53", "value": "Debt weight"}
+{"cell": "DCF!B53", "value": "=$B$36/(1+$B$36)", "cached_value": null}
+{"cell": "DCF!A54", "value": "WACC"}
+{"cell": "DCF!B54", "value": "=$B$50*$B$52+$B$51*$B$53", "cached_value": null}
+{"cell": "DCF!A56", "value": "Stub FCF"}
+{"cell": "DCF!B56", "value": "=C21*$B$27", "cached_value": null}
+{"cell": "DCF!A57", "value": "Stub mid-year discount period"}
+{"cell": "DCF!B57", "value": "=$B$27/2", "cached_value": null}
+{"cell": "DCF!A58", "value": "PV stub FCF"}
+{"cell": "DCF!B58", "value": "=B56/(1+$B$54)^B57", "cached_value": null}
+{"cell": "DCF!A60", "value": "PV of full-year FCFs"}
+{"cell": "DCF!B60", "value": "=D21/(1+$B$54)^($B$27+0.5)+E21/(1+$B$54)^($B$27+1.5)+F21/(1+$B$54)^($B$27+2.5)+G21/(1+$B$54)^($B$27+3.5)+H21/(1+$B$54)^($B$27+4.5)", "cached_value": null}
+{"cell": "DCF!A61", "value": "Terminal value (Gordon)"}
+{"cell": "DCF!B61", "value": "=H21*(1+$B$37)/($B$54-$B$37)", "cached_value": null}
+{"cell": "DCF!A62", "value": "PV terminal value (Gordon)"}
+{"cell": "DCF!B62", "value": "=B61/(1+$B$54)^($B$27+4.5)", "cached_value": null}
+{"cell": "DCF!A63", "value": "Enterprise value (Gordon)"}
+{"cell": "DCF!B63", "value": "=B58+B60+B62", "cached_value": null}
+{"cell": "DCF!A64", "value": "Less: debt"}
+{"cell": "DCF!B64", "value": "=$B$31", "cached_value": null}
+{"cell": "DCF!A65", "value": "Add: cash"}
+{"cell": "DCF!B65", "value": "=$B$32", "cached_value": null}
+{"cell": "DCF!A66", "value": "Equity value (Gordon)"}
+{"cell": "DCF!B66", "value": "=B63-B64+B65", "cached_value": null}
+{"cell": "DCF!A67", "value": "Implied share price (Gordon)"}
+{"cell": "DCF!B67", "value": "=B66/$B$33", "cached_value": null}
+{"cell": "DCF!A69", "value": "Terminal value (Exit)"}
+{"cell": "DCF!B69", "value": "=(H14+H15)*$B$38", "cached_value": null}
+{"cell": "DCF!A70", "value": "PV terminal value (Exit)"}
+{"cell": "DCF!B70", "value": "=B69/(1+$B$54)^($B$27+5)", "cached_value": null}
+{"cell": "DCF!A71", "value": "Enterprise value (Exit)"}
+{"cell": "DCF!B71", "value": "=B58+B60+B70", "cached_value": null}
+{"cell": "DCF!A72", "value": "Implied share price (Exit)"}
+{"cell": "DCF!B72", "value": "=(B71-B64+B65)/$B$33", "cached_value": null}
+{"cell": "DCF!A73", "value": "Current share price"}
+{"cell": "DCF!B73", "value": "=$B$34", "cached_value": null}
+{"cell": "DCF!A74", "value": "Upside / (downside) vs. current"}
+{"cell": "DCF!B74", "value": "=B67/B73-1", "cached_value": null}
+{"cell": "DCF!A75", "value": "Timeline / Discount Periods"}
+{"cell": "DCF!B76", "value": "Stub FY26"}
+{"cell": "DCF!C76", "value": "FY2027"}
+{"cell": "DCF!D76", "value": "FY2028"}
+{"cell": "DCF!E76", "value": "FY2029"}
+{"cell": "DCF!F76", "value": "FY2030"}
+{"cell": "DCF!G76", "value": "FY2031"}
+{"cell": "DCF!A77", "value": "Standard period"}
+{"cell": "DCF!B77", "value": "=$B$27+0", "cached_value": null}
+{"cell": "DCF!C77", "value": "=$B$27+1", "cached_value": null}
+{"cell": "DCF!D77", "value": "=$B$27+2", "cached_value": null}
+{"cell": "DCF!E77", "value": "=$B$27+3", "cached_value": null}
+{"cell": "DCF!F77", "value": "=$B$27+4", "cached_value": null}
+{"cell": "DCF!G77", "value": "=$B$27+5", "cached_value": null}
+{"cell": "DCF!A78", "value": "Mid-year period"}
+{"cell": "DCF!B78", "value": "=$B$27/2", "cached_value": null}
+{"cell": "DCF!C78", "value": "=$B$27+0+0.5", "cached_value": null}
+{"cell": "DCF!D78", "value": "=$B$27+1+0.5", "cached_value": null}
+{"cell": "DCF!E78", "value": "=$B$27+2+0.5", "cached_value": null}
+{"cell": "DCF!F78", "value": "=$B$27+3+0.5", "cached_value": null}
+{"cell": "DCF!G78", "value": "=$B$27+4+0.5", "cached_value": null}
+{"cell": "DCF!A81", "value": "Sensitivity — implied share price (Gordon growth; base case marked by [base])"}
+{"cell": "DCF!A82", "value": "WACC / g"}
+{"cell": "DCF!B82", "value": 0.0175}
+{"cell": "DCF!C82", "value": 0.0225}
+{"cell": "DCF!D82", "value": 0.025}
+{"cell": "DCF!E82", "value": 0.0275}
+{"cell": "DCF!F82", "value": 0.0325}
+{"cell": "DCF!A83", "value": 0.0726}
+{"cell": "DCF!B83", "value": "=($B$58+$B$60+($H$21*(1+B$82)/($A83-B$82))/(1+$A83)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!C83", "value": "=($B$58+$B$60+($H$21*(1+C$82)/($A83-C$82))/(1+$A83)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!D83", "value": "=($B$58+$B$60+($H$21*(1+D$82)/($A83-D$82))/(1+$A83)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!E83", "value": "=($B$58+$B$60+($H$21*(1+E$82)/($A83-E$82))/(1+$A83)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!F83", "value": "=($B$58+$B$60+($H$21*(1+F$82)/($A83-F$82))/(1+$A83)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!A84", "value": 0.0826}
+{"cell": "DCF!B84", "value": "=($B$58+$B$60+($H$21*(1+B$82)/($A84-B$82))/(1+$A84)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!C84", "value": "=($B$58+$B$60+($H$21*(1+C$82)/($A84-C$82))/(1+$A84)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!D84", "value": "=($B$58+$B$60+($H$21*(1+D$82)/($A84-D$82))/(1+$A84)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!E84", "value": "=($B$58+$B$60+($H$21*(1+E$82)/($A84-E$82))/(1+$A84)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!F84", "value": "=($B$58+$B$60+($H$21*(1+F$82)/($A84-F$82))/(1+$A84)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!A85", "value": 0.0926}
+{"cell": "DCF!B85", "value": "=($B$58+$B$60+($H$21*(1+B$82)/($A85-B$82))/(1+$A85)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!C85", "value": "=($B$58+$B$60+($H$21*(1+C$82)/($A85-C$82))/(1+$A85)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!D85", "value": "=($B$58+$B$60+($H$21*(1+D$82)/($A85-D$82))/(1+$A85)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null, "comment": "Base case"}
+{"cell": "DCF!E85", "value": "=($B$58+$B$60+($H$21*(1+E$82)/($A85-E$82))/(1+$A85)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!F85", "value": "=($B$58+$B$60+($H$21*(1+F$82)/($A85-F$82))/(1+$A85)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!A86", "value": 0.1026}
+{"cell": "DCF!B86", "value": "=($B$58+$B$60+($H$21*(1+B$82)/($A86-B$82))/(1+$A86)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!C86", "value": "=($B$58+$B$60+($H$21*(1+C$82)/($A86-C$82))/(1+$A86)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!D86", "value": "=($B$58+$B$60+($H$21*(1+D$82)/($A86-D$82))/(1+$A86)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!E86", "value": "=($B$58+$B$60+($H$21*(1+E$82)/($A86-E$82))/(1+$A86)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!F86", "value": "=($B$58+$B$60+($H$21*(1+F$82)/($A86-F$82))/(1+$A86)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!A87", "value": 0.1126}
+{"cell": "DCF!B87", "value": "=($B$58+$B$60+($H$21*(1+B$82)/($A87-B$82))/(1+$A87)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!C87", "value": "=($B$58+$B$60+($H$21*(1+C$82)/($A87-C$82))/(1+$A87)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!D87", "value": "=($B$58+$B$60+($H$21*(1+D$82)/($A87-D$82))/(1+$A87)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!E87", "value": "=($B$58+$B$60+($H$21*(1+E$82)/($A87-E$82))/(1+$A87)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!F87", "value": "=($B$58+$B$60+($H$21*(1+F$82)/($A87-F$82))/(1+$A87)^($B$27+4.5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!A90", "value": "Sensitivity — Exit EV / EBITDA"}
+{"cell": "DCF!B91", "value": 12}
+{"cell": "DCF!C91", "value": 13.5}
+{"cell": "DCF!D91", "value": 15}
+{"cell": "DCF!E91", "value": 16.5}
+{"cell": "DCF!F91", "value": 18}
+{"cell": "DCF!A92", "value": "Implied share price"}
+{"cell": "DCF!B92", "value": "=($B$58+$B$60+($H$14+$H$15)*B$91/(1+$B$54)^($B$27+5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!C92", "value": "=($B$58+$B$60+($H$14+$H$15)*C$91/(1+$B$54)^($B$27+5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!D92", "value": "=($B$58+$B$60+($H$14+$H$15)*D$91/(1+$B$54)^($B$27+5)-$B$64+$B$65)/$B$33", "cached_value": null, "comment": "Base case"}
+{"cell": "DCF!E92", "value": "=($B$58+$B$60+($H$14+$H$15)*E$91/(1+$B$54)^($B$27+5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!F92", "value": "=($B$58+$B$60+($H$14+$H$15)*F$91/(1+$B$54)^($B$27+5)-$B$64+$B$65)/$B$33", "cached_value": null}
+{"cell": "DCF!A95", "value": "Sensitivity — near-term ABL revenue growth"}
+{"cell": "DCF!B96", "value": 0.005}
+{"cell": "DCF!C96", "value": 0.015}
+{"cell": "DCF!D96", "value": 0.025}
+{"cell": "DCF!E96", "value": 0.035}
+{"cell": "DCF!F96", "value": 0.045}
+{"cell": "DCF!A97", "value": "Implied share price"}
+{"cell": "DCF!B97", "value": "=($B$67)*(1+(B$96-$B$39)*0.6)", "cached_value": null}
+{"cell": "DCF!C97", "value": "=($B$67)*(1+(C$96-$B$39)*0.6)", "cached_value": null}
+{"cell": "DCF!D97", "value": "=($B$67)*(1+(D$96-$B$39)*0.6)", "cached_value": null, "comment": "Base case"}
+{"cell": "DCF!E97", "value": "=($B$67)*(1+(E$96-$B$39)*0.6)", "cached_value": null}
+{"cell": "DCF!F97", "value": "=($B$67)*(1+(F$96-$B$39)*0.6)", "cached_value": null}
+{"cell": "DCF!A100", "value": "Terminal methodology / reconciliation"}
+{"cell": "DCF!A101", "value": "Gordon Growth: mid-year adjustment is used because normalized FCF is generated throughout the terminal year; terminal value is discounted at the FY2031 mid-year period."}
+{"cell": "DCF!A102", "value": "Exit Multiple: terminal value is based on an assumed FY2031 year-end EV/EBITDA market convention and is discounted at the year-end period (stub fraction + 5), with no mid-year adjustment."}
+{"cell": "DCF!A103", "value": "Gordon Growth is the primary method because Acuity has recurring product/service revenue and a reinvestment profile that can be forecast explicitly; exit multiple is a cross-check."}
+SHEET Historical: rows=21 columns=6
+{"cell": "Historical!A1", "value": "Acuity Inc. (AYI) — Historical Financials"}
+{"cell": "Historical!B3", "value": "FY2023"}
+{"cell": "Historical!C3", "value": "FY2024"}
+{"cell": "Historical!D3", "value": "FY2025"}
+{"cell": "Historical!A4", "value": "ABL revenue ($mm)"}
+{"cell": "Historical!B4", "value": 3722.8}
+{"cell": "Historical!C4", "value": 3573.4}
+{"cell": "Historical!D4", "value": 3612.2}
+{"cell": "Historical!A5", "value": "AIS revenue ($mm)"}
+{"cell": "Historical!B5", "value": 252.7}
+{"cell": "Historical!C5", "value": 291.9}
+{"cell": "Historical!D5", "value": 764.3}
+{"cell": "Historical!A6", "value": "Eliminations ($mm)"}
+{"cell": "Historical!B6", "value": -23.3}
+{"cell": "Historical!C6", "value": -24.3}
+{"cell": "Historical!D6", "value": -30.9}
+{"cell": "Historical!A7", "value": "Total revenue ($mm)"}
+{"cell": "Historical!B7", "value": 3952.2}
+{"cell": "Historical!C7", "value": 3841}
+{"cell": "Historical!D7", "value": 4345.6}
+{"cell": "Historical!A8", "value": "Operating income ($mm)"}
+{"cell": "Historical!B8", "value": 473.4}
+{"cell": "Historical!C8", "value": 553.3}
+{"cell": "Historical!D8", "value": 563.9}
+{"cell": "Historical!A9", "value": "D&A ($mm)"}
+{"cell": "Historical!B9", "value": 93.2}
+{"cell": "Historical!C9", "value": 91.1}
+{"cell": "Historical!D9", "value": 133.1}
+{"cell": "Historical!A10", "value": "Capex ($mm)"}
+{"cell": "Historical!B10", "value": 66.7}
+{"cell": "Historical!C10", "value": 64}
+{"cell": "Historical!D10", "value": 68.4}
+{"cell": "Historical!A11", "value": "Net income ($mm)"}
+{"cell": "Historical!B11", "value": 346}
+{"cell": "Historical!C11", "value": 422.6}
+{"cell": "Historical!D11", "value": 396.6}
+{"cell": "Historical!A12", "value": "Cash from operations ($mm)"}
+{"cell": "Historical!C12", "value": 619.2}
+{"cell": "Historical!D12", "value": 601.4}
+{"cell": "Historical!A13", "value": "Special charges ($mm)"}
+{"cell": "Historical!B13", "value": 26.9}
+{"cell": "Historical!C13", "value": 0}
+{"cell": "Historical!D13", "value": 29.7}
+{"cell": "Historical!A16", "value": "Normalization / accounting policy"}
+{"cell": "Historical!A17", "value": "FY2023 special charges: $26.9mm disclosed in Note 13 (impairment $18.3mm, severance $7.7mm, other $0.9mm); retained in reported history, not forecast as recurring."}
+{"cell": "Historical!A18", "value": "FY2025 special charges: $29.7mm disclosed in Note 13 (impairment $16.7mm, severance $7.2mm, other $5.8mm); retained in reported history, not forecast as recurring."}
+{"cell": "Historical!A19", "value": "Operating leases (ASC 842): lease expense remains operating expense; no artificial EBITDA add-back. ROU/liability are non-cash balance-sheet items; DCF uses cash Capex and change in operating NWC."}
+{"cell": "Historical!A20", "value": "Stock compensation: included in operating expense and added back only in CFO historically; forecast FCF does not add it back separately because it is an ongoing compensation cost and dilution is captured in fully diluted shares."}
+{"cell": "Historical!A21", "value": "Acquisition-related intangible amortization: included in D&A and added back in FCF as a non-cash charge; no special normalization in EBIT, preserving consistent operating economics."}
+SHEET Sources & Notes: rows=11 columns=3
+{"cell": "Sources & Notes!A1", "value": "Sources, Assumptions & Limitations"}
+{"cell": "Sources & Notes!A3", "value": "SEC FY2025 10-K"}
+{"cell": "Sources & Notes!B3", "value": "https://www.sec.gov/Archives/edgar/data/1144215/000114421525000082/ayi-20250831.htm"}
+{"cell": "Sources & Notes!C3", "value": "Historical FY23-FY25 segment revenue, operating income, D&A, capex, debt, cash, special charges and accounting disclosures."}
+{"cell": "Sources & Notes!A4", "value": "SEC FY2024 10-K"}
+{"cell": "Sources & Notes!B4", "value": "https://www.sec.gov/Archives/edgar/data/1144215/000114421524000085/ayi-20240831.htm"}
+{"cell": "Sources & Notes!C4", "value": "Cross-check FY2024 historicals."}
+{"cell": "Sources & Notes!A5", "value": "SEC FY2023 10-K"}
+{"cell": "Sources & Notes!B5", "value": "https://www.sec.gov/Archives/edgar/data/1144215/000114421523000090/ayi-20230831.htm"}
+{"cell": "Sources & Notes!C5", "value": "Cross-check FY2023 historicals."}
+{"cell": "Sources & Notes!A6", "value": "Treasury daily rates"}
+{"cell": "Sources & Notes!B6", "value": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.htm"}
+{"cell": "Sources & Notes!C6", "value": "Permitted source for 10-year Treasury. Valuation date 2/28/26 is a Saturday; date-specific 2026 observation was not available in the retrieved feed, so 4.0% is flagged as an assumption."}
+{"cell": "Sources & Notes!A7", "value": "Damodaran data"}
+{"cell": "Sources & Notes!B7", "value": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html"}
+{"cell": "Sources & Notes!C7", "value": "Permitted beta source; 1.15 unlevered Electrical Equipment beta, January 2026 dataset (verified in downloaded HTML)."}
+{"cell": "Sources & Notes!A8", "value": "Damodaran ERP"}
+{"cell": "Sources & Notes!B8", "value": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html"}
+{"cell": "Sources & Notes!C8", "value": "Permitted ERP source; 4.69% US ERP, January 2026 dataset (verified in downloaded HTML)."}
+{"cell": "Sources & Notes!A9", "value": "IR / company filings"}
+{"cell": "Sources & Notes!B9", "value": "https://investors.acuitybrands.com/"}
+{"cell": "Sources & Notes!C9", "value": "Management disclosures and presentations; forecast rationales use 10-K strategy language."}
+{"cell": "Sources & Notes!A10", "value": "Market price limitation"}
+{"cell": "Sources & Notes!C10", "value": "No permitted primary source supplied a 2/28/26 AYI closing price; $330 is an explicit placeholder input, not verified market data. Replace before use."}
+{"cell": "Sources & Notes!A11", "value": "Formula / validation note"}
+{"cell": "Sources & Notes!C11", "value": "Workbook formulas are linked; openpyxl writes formulas but does not calculate them. Independently validate in a spreadsheet engine before relying on outputs."}

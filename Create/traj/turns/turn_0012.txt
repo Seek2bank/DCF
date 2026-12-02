@@ -1,0 +1,30 @@
+TURN 12
+
+ASSISTANT
+
+
+TOOL CALL
+{
+  "id": "call_429d4930bfa347c5baa83f85b4ee202e",
+  "type": "function",
+  "function": {
+    "name": "bash",
+    "arguments": "{\"command\":\"python - <<'PY'\\nimport requests\\nu='https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026'\\nr=requests.get(u);print(r.status_code,len(r.text));open('/workspace/treasury2026.html','w').write(r.text)\\nfrom bs4 import BeautifulSoup\\ns=BeautifulSoup(r.text,'html.parser').get_text(' ',strip=True)\\nfor x in ['02/27/2026','02/28/2026']: print(x,s.find(x),s[s.find(x):s.find(x)+500])\\nPY\"}"
+  }
+}
+
+USAGE
+{"completion_tokens": 380, "total_tokens": 16123, "prompt_tokens": 15743, "prompt_tokens_details": {"cached_tokens": 14208, "cache_write_tokens": 0, "cached_creation_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 217}}
+
+COMMAND
+python - <<'PY'
+import requests
+u='https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026'
+r=requests.get(u);print(r.status_code,len(r.text));open('/workspace/treasury2026.html','w').write(r.text)
+from bs4 import BeautifulSoup
+s=BeautifulSoup(r.text,'html.parser').get_text(' ',strip=True)
+for x in ['02/27/2026','02/28/2026']: print(x,s.find(x),s[s.find(x):s.find(x)+500])
+PY
+
+TOOL RESULT
+{"exit_code": 0, "output": "200 76401\n02/27/2026 -1 \n02/28/2026 -1 \n", "truncated": false}

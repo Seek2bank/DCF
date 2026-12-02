@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "model": "gpt-6.1-sol",
+  "base_url": "http://10.98.36.138:53996/v1",
+  "run_dir": "/home/jhy/Tasks/FrontierFinance-DCF/batches/20261202-three-models-45-runs/runs/gpt-6.1-sol-acuity-r1",
+  "output_dir": "/home/jhy/Tasks/flywheel/outputs/step1/acuity-codex-sol-v2",
+  "step": 1,
+  "error": "Codex exceeded 1800 seconds",
+  "elapsed_seconds": 1800.27
+}

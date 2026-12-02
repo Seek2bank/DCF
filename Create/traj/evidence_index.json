@@ -1,0 +1,198 @@
+{
+  "task:prompt": {
+    "path": "task.md",
+    "evidence_text_path": "task.md"
+  },
+  "rubric:dcf": {
+    "path": "rubric.csv",
+    "evidence_text_path": "rubric.csv"
+  },
+  "run:summary": {
+    "path": "run_summary.json",
+    "evidence_text_path": "run_summary.json"
+  },
+  "run:config": {
+    "path": "run_config.json",
+    "evidence_text_path": "run_config.json"
+  },
+  "turn:1": {
+    "path": "turns/turn_0001.txt",
+    "evidence_text_path": "turns/turn_0001.txt"
+  },
+  "turn:2": {
+    "path": "turns/turn_0002.txt",
+    "evidence_text_path": "turns/turn_0002.txt"
+  },
+  "turn:3": {
+    "path": "turns/turn_0003.txt",
+    "evidence_text_path": "turns/turn_0003.txt"
+  },
+  "turn:4": {
+    "path": "turns/turn_0004.txt",
+    "evidence_text_path": "turns/turn_0004.txt"
+  },
+  "turn:5": {
+    "path": "turns/turn_0005.txt",
+    "evidence_text_path": "turns/turn_0005.txt"
+  },
+  "turn:6": {
+    "path": "turns/turn_0006.txt",
+    "evidence_text_path": "turns/turn_0006.txt"
+  },
+  "turn:7": {
+    "path": "turns/turn_0007.txt",
+    "evidence_text_path": "turns/turn_0007.txt"
+  },
+  "turn:8": {
+    "path": "turns/turn_0008.txt",
+    "evidence_text_path": "turns/turn_0008.txt"
+  },
+  "turn:9": {
+    "path": "turns/turn_0009.txt",
+    "evidence_text_path": "turns/turn_0009.txt"
+  },
+  "turn:10": {
+    "path": "turns/turn_0010.txt",
+    "evidence_text_path": "turns/turn_0010.txt"
+  },
+  "turn:11": {
+    "path": "turns/turn_0011.txt",
+    "evidence_text_path": "turns/turn_0011.txt"
+  },
+  "turn:12": {
+    "path": "turns/turn_0012.txt",
+    "evidence_text_path": "turns/turn_0012.txt"
+  },
+  "turn:13": {
+    "path": "turns/turn_0013.txt",
+    "evidence_text_path": "turns/turn_0013.txt"
+  },
+  "turn:14": {
+    "path": "turns/turn_0014.txt",
+    "evidence_text_path": "turns/turn_0014.txt"
+  },
+  "turn:15": {
+    "path": "turns/turn_0015.txt",
+    "evidence_text_path": "turns/turn_0015.txt"
+  },
+  "turn:16": {
+    "path": "turns/turn_0016.txt",
+    "evidence_text_path": "turns/turn_0016.txt"
+  },
+  "turn:17": {
+    "path": "turns/turn_0017.txt",
+    "evidence_text_path": "turns/turn_0017.txt"
+  },
+  "turn:18": {
+    "path": "turns/turn_0018.txt",
+    "evidence_text_path": "turns/turn_0018.txt"
+  },
+  "turn:19": {
+    "path": "turns/turn_0019.txt",
+    "evidence_text_path": "turns/turn_0019.txt"
+  },
+  "turn:20": {
+    "path": "turns/turn_0020.txt",
+    "evidence_text_path": "turns/turn_0020.txt"
+  },
+  "turn:21": {
+    "path": "turns/turn_0021.txt",
+    "evidence_text_path": "turns/turn_0021.txt"
+  },
+  "turn:22": {
+    "path": "turns/turn_0022.txt",
+    "evidence_text_path": "turns/turn_0022.txt"
+  },
+  "turn:23": {
+    "path": "turns/turn_0023.txt",
+    "evidence_text_path": "turns/turn_0023.txt"
+  },
+  "turn:24": {
+    "path": "turns/turn_0024.txt",
+    "evidence_text_path": "turns/turn_0024.txt"
+  },
+  "turn:25": {
+    "path": "turns/turn_0025.txt",
+    "evidence_text_path": "turns/turn_0025.txt"
+  },
+  "turn:26": {
+    "path": "turns/turn_0026.txt",
+    "evidence_text_path": "turns/turn_0026.txt"
+  },
+  "turn:27": {
+    "path": "turns/turn_0027.txt",
+    "evidence_text_path": "turns/turn_0027.txt"
+  },
+  "turn:28": {
+    "path": "turns/turn_0028.txt",
+    "evidence_text_path": "turns/turn_0028.txt"
+  },
+  "turn:29": {
+    "path": "turns/turn_0029.txt",
+    "evidence_text_path": "turns/turn_0029.txt"
+  },
+  "turn:30": {
+    "path": "turns/turn_0030.txt",
+    "evidence_text_path": "turns/turn_0030.txt"
+  },
+  "turn:31": {
+    "path": "turns/turn_0031.txt",
+    "evidence_text_path": "turns/turn_0031.txt"
+  },
+  "turn:32": {
+    "path": "turns/turn_0032.txt",
+    "evidence_text_path": "turns/turn_0032.txt"
+  },
+  "turn:33": {
+    "path": "turns/turn_0033.txt",
+    "evidence_text_path": "turns/turn_0033.txt"
+  },
+  "turn:34": {
+    "path": "turns/turn_0034.txt",
+    "evidence_text_path": "turns/turn_0034.txt"
+  },
+  "turn:35": {
+    "path": "turns/turn_0035.txt",
+    "evidence_text_path": "turns/turn_0035.txt"
+  },
+  "turn:36": {
+    "path": "turns/turn_0036.txt",
+    "evidence_text_path": "turns/turn_0036.txt"
+  },
+  "turn:37": {
+    "path": "turns/turn_0037.txt",
+    "evidence_text_path": "turns/turn_0037.txt"
+  },
+  "turn:38": {
+    "path": "turns/turn_0038.txt",
+    "evidence_text_path": "turns/turn_0038.txt"
+  },
+  "turn:39": {
+    "path": "turns/turn_0039.txt",
+    "evidence_text_path": "turns/turn_0039.txt"
+  },
+  "turn:40": {
+    "path": "turns/turn_0040.txt",
+    "evidence_text_path": "turns/turn_0040.txt"
+  },
+  "artifact:submitted/AYI_DCF.xlsx": {
+    "path": "artifacts/submitted/AYI_DCF.xlsx",
+    "evidence_text_path": "artifact_views/submitted__AYI_DCF.xlsx.txt"
+  },
+  "artifact:submitted/README.md": {
+    "path": "artifacts/submitted/README.md",
+    "evidence_text_path": "artifacts/submitted/README.md"
+  },
+  "artifact:workspace/build.py": {
+    "path": "artifacts/workspace/build.py",
+    "evidence_text_path": "artifacts/workspace/build.py"
+  },
+  "artifact:workspace/xq.py": {
+    "path": "artifacts/workspace/xq.py",
+    "evidence_text_path": "artifacts/workspace/xq.py"
+  },
+  "artifact:workspace/filings/10K_FY2025.htm": {
+    "path": "artifacts/workspace/filings/10K_FY2025.htm",
+    "evidence_text_path": "artifacts/workspace/filings/10K_FY2025.htm"
+  }
+}

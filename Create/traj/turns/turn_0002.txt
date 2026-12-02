@@ -1,0 +1,48 @@
+TURN 2
+
+ASSISTANT
+
+
+TOOL CALL
+{
+  "id": "call_a3f0e37609784bc28bb5bb6465ae102a",
+  "type": "function",
+  "function": {
+    "name": "bash",
+    "arguments": "{\"command\": \"python - <<'PY'\\nimport requests\\nh={'User-Agent':'analyst research analyst@example.com'}\\nu='https://data.sec.gov/submissions/CIK0001144215.json'\\nr=requests.get(u,headers=h);print(r.status_code,len(r.content));open('/workspace/sec_submissions.json','wb').write(r.content)\\nPY\"}"
+  }
+}
+
+TOOL CALL
+{
+  "id": "call_e662dcaf735040b389a632137fa07d91",
+  "type": "function",
+  "function": {
+    "name": "bash",
+    "arguments": "{\"command\": \"python - <<'PY'\\nimport requests\\nu='https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xmlview.aspx?data=yield'\\nr=requests.get(u);print(r.status_code,len(r.content));open('/workspace/treasury.xml','wb').write(r.content)\\nPY\"}"
+  }
+}
+
+USAGE
+{"completion_tokens": 294, "total_tokens": 3125, "prompt_tokens": 2831, "prompt_tokens_details": {"cached_tokens": 1280, "cache_write_tokens": 0, "cached_creation_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 105}}
+
+COMMAND
+python - <<'PY'
+import requests
+h={'User-Agent':'analyst research analyst@example.com'}
+u='https://data.sec.gov/submissions/CIK0001144215.json'
+r=requests.get(u,headers=h);print(r.status_code,len(r.content));open('/workspace/sec_submissions.json','wb').write(r.content)
+PY
+
+TOOL RESULT
+{"exit_code": 0, "output": "200 164670\n", "truncated": false}
+
+COMMAND
+python - <<'PY'
+import requests
+u='https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xmlview.aspx?data=yield'
+r=requests.get(u);print(r.status_code,len(r.content));open('/workspace/treasury.xml','wb').write(r.content)
+PY
+
+TOOL RESULT
+{"exit_code": 0, "output": "200 71855\n", "truncated": false}

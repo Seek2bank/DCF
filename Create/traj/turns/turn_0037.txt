@@ -1,0 +1,29 @@
+TURN 37
+
+ASSISTANT
+
+
+TOOL CALL
+{
+  "id": "chatcmpl-tool-9123cfcf2122474e",
+  "type": "function",
+  "function": {
+    "name": "bash",
+    "arguments": "{\"command\": \"cd /workspace && python - <<'PY'\\nfrom bs4 import BeautifulSoup\\nimport re\\nt=BeautifulSoup(open('filings/10K_FY2025.htm').read(),'html.parser').get_text(' ',strip=True)\\nprint('--- special charges note'); print(t[308700:311500])\\nprint('\\\\n--- misc/other'); i=t.find('Note 16'); print(t[i:i+1200])\\nPY\"}"
+  }
+}
+
+USAGE
+{"prompt_tokens": 70172, "total_tokens": 70516, "completion_tokens": 344, "completion_tokens_details": {"reasoning_tokens": 213}}
+
+COMMAND
+cd /workspace && python - <<'PY'
+from bs4 import BeautifulSoup
+import re
+t=BeautifulSoup(open('filings/10K_FY2025.htm').read(),'html.parser').get_text(' ',strip=True)
+print('--- special charges note'); print(t[308700:311500])
+print('\n--- misc/other'); i=t.find('Note 16'); print(t[i:i+1200])
+PY
+
+TOOL RESULT
+{"exit_code": 0, "output": "--- special charges note\narket value of approximately $ 12.8 million, which represented approximately 2.2 % of the total fair market value of the assets in those defined contribution plans. Note 13 \u2014 Special Charges During the year ended August\u00a031, 2025, we recognized $ 29.7 million of pre-tax special charges, which consisted primarily of impairments of long-lived assets as well as employee severance costs related to productivity initiatives. We recognized no pre-tax special charges during the year ended August\u00a031, 2024. During the year ended August\u00a031, 2023, we recognized $ 26.9 million of pre-tax special charges, which primarily included impairment charges of indefinite-lived intangible assets; impairments of certain retained assets associated with our previously owned Sunoptics prismatic skylights business that were not transferred in connection with the sale; and severance and employee-related costs in connection with the Sunoptics divestiture as well as streamlining activities initiated during the fourth quarter of fiscal 2023. The details of the special charges during the periods presented are summarized as follows (in millions): Year Ended August 31, 2025 2023 Impairment charges $ 16.7 $ 18.3 Severance and employee-related costs 7.2 7.7 Other items 5.8 0.9 Total special charges $ 29.7 $ 26.9 As of August\u00a031, 2025, we had $ 0.4 million of remaining accruals related to special charges, which are included in Accrued compensation in the Consolidated Balance Sheets . These amounts related to unpaid severance and employee-related costs from our third quarter fiscal 2025 actions. As of August\u00a031, 2024, there were no remaining accruals related to special charges. 74 Table of Contents ACUITY INC. NOTES\u00a0TO CONSOLIDATED FINANCIAL STATEMENTS Note 14 \u2014 Common Stock and Related Matters Common Stock Changes in common stock during the periods presented were as follows (amounts and shares in millions): Common Stock Shares Amount (At par) Balance at August 31, 2022 54.2 $ 0.5 Vesting of share-based payment awards (1) 0.2 \u2014 Stock options exercised \u2014 * \u2014 Balance at August 31, 2023 54.4 0.5 Vesting of share-based payment awards (1) 0.1 \u2014 Stock options exercised 0.1 \u2014 Balance at August 31, 2024 54.6 0.5 Vesting of share-based payment awards (1) 0.2 \u2014 Stock options exercised 0.1 \u2014 Balance at August 31, 2025 54.9 $ 0.5 ___________________________ * Represents shares of less than 0.1 million. (1) Shown net of cancellations for tax withholdings As of August\u00a031, 2025 and 2024, we had 24.2 million and 23.8 million of repurchased shares, respectively, recorded as treasury stock at an original repurchase cost of $ 2.65 billion and $ 2.53 billion, respectively. Excise taxes on corporate stock repurchases are accounted for as an increase to the cost basis of our share repurchases. During fiscal 2025\n\n--- misc/other\nNote 16 \u2014 Supplemental Disaggregated Information 79 Note 17 \u2014 Subsequent Event 80 31 Table of Contents MANAGEMENT\u2019S REPORT ON INTERNAL CONTROL OVER FINANCIAL REPORTING ACUITY INC. The management of Acuity Inc. is responsible for establishing and maintaining adequate internal control over financial reporting. Internal control over financial reporting is defined in Rule\u00a013a-15(f) and 15d-15(f) promulgated under the Securities Exchange Act of 1934. Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate. The Company\u2019s management assessed the effectiveness of the Company\u2019s internal control over financial reporting as of August\u00a031, 2025. In making this assessment, the Company\u2019s management used the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission (\u201cCOSO\u201d) in Internal Control-Integrated Framework (2013 Framework) . Based on this assessment, manageme\n", "truncated": false}

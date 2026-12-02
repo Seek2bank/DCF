@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "protected": {
+    "broken.xlsx": "391d47248f0796888b05baab20e701fd270f71edb54c8c2c9711f13554d66bcf",
+    "original_build.py": "0f3521efa9d0fcbee98e71acad682a9907545d75f67646402bf7a043f4e66270",
+    "inputs.json": "3943fe11ab93363c8339e4b41a0e26409384cf13f404736f6819be445e26fc08"
+  }
+}

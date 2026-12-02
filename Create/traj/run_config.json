@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.1-sol",
+  "task": "acuity",
+  "max_turns": 400,
+  "max_seconds": 5400,
+  "harness": "custom bash + submit; no GUI; not official Inspect harness"
+}
